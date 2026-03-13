@@ -595,6 +595,10 @@ body {
     padding-top: 5rem;
   }
 
+  .section {
+    padding: 3rem 1.5rem;
+  }
+
   .hero-inner {
     grid-template-columns: 1fr;
     text-align: center;
@@ -645,4 +649,9 @@ body {
     align-items: center;
     text-align: center;
   }
+}
+
+/* Active nav link */
+.nav-links a.active {
+  color: var(--accent);
 }

@@ -51,9 +51,82 @@
   animatedSections.forEach(function (el) {
     observer.observe(el);
   });
-  animatedCards.forEach(function (el) {
+  animatedCards.forEach(function (el, index) {
+    el.style.transitionDelay = (index * 80) + 'ms';
     observer.observe(el);
   });
+
+  // Type-on-scroll effect for selected text elements
+  const typeTargets = document.querySelectorAll('.type-on-scroll');
+
+  typeTargets.forEach(function (el) {
+    const fullText = el.textContent.trim();
+    el.dataset.fullText = fullText;
+    el.textContent = '';
+  });
+
+  function typeElement(el) {
+    if (el.dataset.typingStarted === 'true') return;
+    el.dataset.typingStarted = 'true';
+
+    const text = el.dataset.fullText || '';
+    let index = 0;
+
+    function step() {
+      if (index > text.length) return;
+      el.textContent = text.slice(0, index);
+      index += 1;
+      if (index <= text.length) {
+        setTimeout(step, 50);
+      }
+    }
+
+    step();
+  }
+
+  if (typeTargets.length) {
+    const typeObserver = new IntersectionObserver(
+      function (entries, obs) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          typeElement(entry.target);
+          obs.unobserve(entry.target);
+        });
+      },
+      { threshold: 0.4 }
+    );
+
+    typeTargets.forEach(function (el) {
+      typeObserver.observe(el);
+    });
+  }
+
+  // Active nav link based on scroll position
+  const sections = document.querySelectorAll('main section[id]');
+  const navLinksAll = document.querySelectorAll('.nav-links a[href^="#"]');
+
+  if (sections.length && navLinksAll.length) {
+    const sectionObserver = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          const id = entry.target.id;
+          navLinksAll.forEach(function (link) {
+            if (link.getAttribute('href') === `#${id}`) {
+              link.classList.add('active');
+            } else {
+              link.classList.remove('active');
+            }
+          });
+        });
+      },
+      { threshold: 0.4 }
+    );
+
+    sections.forEach(function (section) {
+      sectionObserver.observe(section);
+    });
+  }
 
   // Background that reacts to cursor movement (entire screen)
   const pageBg = document.querySelector('.page-bg');
