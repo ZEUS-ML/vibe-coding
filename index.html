@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shahid Danish | Portfolio</title>
+  <link rel="icon" type="image/jpeg" href="pfp.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@300;500;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="page-bg"></div>
+  <nav class="nav" id="nav">
+    <a href="#hero" class="nav-logo">SD</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#hobbies">Hobbies</a></li>
+      <li><a href="#socials">Connect</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-inner">
+        <div class="hero-main">
+          <h1 class="hero-title">
+            <span class="hero-greet">Hi, I'm</span>
+            <span class="hero-name">Shahid Danish</span>
+          </h1>
+          <p class="hero-sub">
+            BTech CSE (IoT) · BCE Bakhtiyarpur
+            <span class="hero-tagline">
+              <span class="hero-tagline-prefix">I’m into</span>
+              <span class="hero-roles" id="heroRoles"></span>
+            </span>
+          </p>
+          <a href="#about" class="hero-cta">Explore my world</a>
+        </div>
+        <div class="hero-avatar">
+          <div class="hero-avatar-inner">
+            <img src="pfp.jpg" alt="Profile picture of Shahid Danish">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <h2 class="section-title">About</h2>
+      <div class="about-card">
+        <p>I'm pursuing <strong>BTech in CSE IoT</strong> from <strong>BCE Bakhtiyarpur</strong>. I love building things
+          with code and turning ideas into reality, especially when it blends clean UI with problem-solving.</p>
+        <div class="about-focus">
+          <h3>What I’m focused on now</h3>
+          <ul>
+            <li>Sharpening my DSA skills on LeetCode.</li>
+            <li>Building web projects that feel fast and modern.</li>
+            <li>Exploring new tools and tech that improve developer experience.</li>
+          </ul>
+        </div>
+        <div class="about-fun">
+          <h3>Fun facts</h3>
+          <ul>
+            <li>Most of my best ideas come late at night while vibe coding.</li>
+            <li>I enjoy turning “boring” layouts into something that actually feels alive.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <h3 class="project-title">Personal Workspace</h3>
+          <p class="project-desc">My all-in-one coding playground where I experiment with ideas, snippets, and new tech.</p>
+          <div class="project-meta">
+            <span class="badge">HTML</span>
+            <span class="badge">CSS</span>
+            <span class="badge">JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/ZEUS-ML/Personal-workspace" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <h3 class="project-title">30 Days of Python</h3>
+          <p class="project-desc">A structured journey through Python fundamentals, exercises, and mini projects.</p>
+          <div class="project-meta">
+            <span class="badge">Python</span>
+            <span class="badge">Learning</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/ZEUS-ML/30-Days-Of-Python" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <h3 class="project-title">Project-Based Learning</h3>
+          <p class="project-desc">A curated collection of project-based tutorials I’m using to level up through practice.</p>
+          <div class="project-meta">
+            <span class="badge">Projects</span>
+            <span class="badge">Self-learning</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/ZEUS-ML/project-based-learning" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card" data-skill="web-dev">
+          <span class="skill-icon">🌐</span>
+          <h3>Web Dev</h3>
+          <p>Frontend & full-stack projects</p>
+        </div>
+        <div class="skill-card" data-skill="python">
+          <span class="skill-icon">🐍</span>
+          <h3>Python</h3>
+          <p>Scripts, automation & more</p>
+        </div>
+        <div class="skill-card" data-skill="cpp">
+          <span class="skill-icon">⚙️</span>
+          <h3>C++</h3>
+          <p>Algorithms & systems</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section hobbies" id="hobbies">
+      <h2 class="section-title">Hobbies</h2>
+      <div class="hobby-card">
+        <span class="hobby-icon">🎮</span>
+        <h3>Video Games</h3>
+        <p>Gaming is my go-to for fun and unwinding. I enjoy exploring worlds and competing with friends.</p>
+      </div>
+      <div class="hobby-card">
+        <span class="hobby-icon">📚</span>
+        <h3>Reading</h3>
+        <p>I love getting lost in books, from fiction to non-fiction, to learn, imagine, and see new perspectives.</p>
+      </div>
+      <div class="hobby-card">
+        <span class="hobby-icon">💻</span>
+        <h3>Exploring Tech</h3>
+        <p>Experimenting with new tools, frameworks, and ideas keeps me curious and sharp in the tech world.</p>
+      </div>
+    </section>
+
+    <section class="section socials" id="socials">
+      <h2 class="section-title">Connect</h2>
+      <p class="socials-intro">Find me on these platforms or reach out directly if you’d like to collaborate.</p>
+      <div class="socials-grid">
+        <a href="https://github.com/ZEUS-ML" class="social-link" data-platform="github" title="GitHub" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+          </svg>
+          <span>GitHub</span>
+        </a>
+        <a href="#" class="social-link" data-platform="linkedin" title="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+          </svg>
+          <span>LinkedIn</span>
+        </a>
+        <a href="#" class="social-link" data-platform="twitter" title="X / Twitter">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+          </svg>
+          <span>X</span>
+        </a>
+        <a href="https://leetcode.com/u/zeus-ml/" class="social-link" data-platform="leetcode" title="LeetCode" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M15.63 3.1a1.2 1.2 0 0 1 1.7.1l1.86 2.06a1.2 1.2 0 0 1-.09 1.7l-2.9 2.54a4.5 4.5 0 0 1 .02 4.9l2.88 2.5a1.2 1.2 0 0 1 .09 1.7l-1.86 2.06a1.2 1.2 0 0 1-1.7.1l-3.33-2.9a5.8 5.8 0 0 1-6.9-1.02l-1.7-1.7a2.6 2.6 0 0 1 0-3.68l1.7-1.7a5.8 5.8 0 0 1 6.9-1.02zm-4.2 3.02a3.4 3.4 0 0 0-2.56 1l-1.7 1.7a0.8 0.8 0 0 0 0 1.14l1.7 1.7a3.4 3.4 0 0 0 4.7 0l.53-.46a2.1 2.1 0 1 0-1.12-1.77l-1.1.95a1 1 0 0 1-1.38 0l-1.15-1.15 1.15-1.15a1 1 0 0 1 .7-.29h4.42l1.4-1.22-1.5-1.66z" />
+          </svg>
+          <span>LeetCode</span>
+        </a>
+        <a href="https://www.instagram.com/w_4_l_i_/" class="social-link" data-platform="instagram" title="Instagram" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+          </svg>
+          <span>Instagram</span>
+        </a>
+      </div>
+      <p class="socials-hint">Prefer email? Drop a message and I’ll get back when I’m not grinding LeetCode.</p>
+      <div class="contact-cta" id="contact">
+        <h3>Let’s work together</h3>
+        <p>Have an idea, project, or opportunity? I’m always open to chatting about cool tech and collaborations.</p>
+        <a href="mailto:sahiddanis134@gmail.com" class="contact-button">Say hi via email</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Shahid Danish. Crafted with code and curiosity.</p>
+  </footer>
+
+  <script src="portfolio.js"></script>
+</body>
+
+</html>
